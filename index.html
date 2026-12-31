@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#140b09">
+<title>مطعم الشريف للمشويات · بني سويف · نسخة تجريبية</title>
+<meta name="description" content="صفحة تجريبية غير رسمية لمطعم الشريف للمشويات في بني سويف: العروض المعلنة، أرقام المطعم، العنوان والمواعيد.">
+<!--
+  نسخة تجريبية غير رسمية. غير معتمدة من المطعم.
+  المصادر (كل معلومة في الصفحة مأخوذة من واحد من الاتنين دول):
+  1) قائمة المطعم على جوجل — https://www.google.com/maps/search/?api=1&query=29.071976,31.1093458
+     (الاسم، التقييم 3.9 من 328 مراجعة، فئة «مطعم مأكولات مشوية»، السعر 1–200 ج.م للفرد، رقم 01281818557،
+      يقفل 12 منتصف الليل، خدمات: جلوس داخل المكان / طعام سفري / توصيل، ولا يوجد موقع إلكتروني على القائمة)
+  2) منشورات صفحة المطعم على فيسبوك (صفحة رقم 103044044388063) — الأرقام التلاتة، العنوان، «الشريف ليس لديه فروع أخرى»،
+     أسماء العروض ومكوناتها، وجملة «الشريف سعره ثابت مش بيزيد».
+     مقروءة من مرآة عامة: https://www.foodyas.com/EG/Bayad-al-`Arab/103044044388063/
+  الصور: مفيش صور حقيقية مستخدمة — الأماكن محجوزة لحد ما المطعم يبعت صوره.
+-->
+<style>
+  :root{
+    --ink:#140b09;
+    --ink-2:#1d1210;
+    --card:#22130f;
+    --maroon:#8b1d22;
+    --maroon-deep:#4d0f13;
+    --gold:#e3b24b;
+    --gold-soft:#f2ddaa;
+    --cream:#fbf3e6;
+    --muted:#c9b6a3;
+    --ember:#f0761e;
+    --line:rgba(227,178,75,.22);
+    --radius:18px;
+    --shadow:0 18px 44px rgba(0,0,0,.45);
+    --bar-h:78px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--ink);
+    color:var(--cream);
+    font-family:system-ui,-apple-system,"Segoe UI","Noto Kufi Arabic","Noto Naskh Arabic",Tahoma,Arial,sans-serif;
+    font-size:16px;
+    line-height:1.75;
+    padding-bottom:calc(var(--bar-h) + env(safe-area-inset-bottom,0px));
+    overflow-x:hidden;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:100%;max-width:520px;margin:0 auto;padding:0 18px}
+  .eyebrow{
+    display:inline-block;
+    font-size:12.5px;
+    letter-spacing:.06em;
+    color:var(--gold);
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:5px 13px;
+    margin:0 0 14px;
+    background:rgba(227,178,75,.06);
+  }
+  h2{
+    font-size:clamp(22px,6.4vw,27px);
+    line-height:1.4;
+    margin:0 0 10px;
+    font-weight:800;
+    letter-spacing:-.01em;
+  }
+  h2 .u{
+    background:linear-gradient(180deg,transparent 62%,rgba(240,118,30,.35) 62%);
+  }
+  p{margin:0 0 12px}
+  .lead{color:var(--muted);font-size:15.5px;line-height:1.85}
+
+  /* شريط التنبيه */
+  .ribbon{
+    background:linear-gradient(90deg,var(--maroon-deep),var(--maroon));
+    color:var(--gold-soft);
+    text-align:center;
+    font-size:12.5px;
+    font-weight:700;
+    padding:9px 14px calc(9px);
+    letter-spacing:.01em;
+    border-bottom:1px solid rgba(0,0,0,.35);
+  }
+
+  /* الهيدر */
+  header.site{
+    padding:14px 0 4px;
+    display:flex;
+    align-items:center;
+    gap:12px;
+  }
+  .logo{
+    width:56px;height:56px;border-radius:50%;
+    border:2px solid var(--gold);
+    box-shadow:0 0 0 4px rgba(227,178,75,.10),0 8px 20px rgba(0,0,0,.5);
+    flex:0 0 auto;
+    object-fit:cover;
+    background:var(--maroon-deep);
+  }
+  .brand-name{font-weight:800;font-size:17px;line-height:1.3;margin:0}
+  .brand-sub{font-size:12.5px;color:var(--muted);margin:0}
+  .header-call{
+    margin-inline-start:auto;
+    display:inline-flex;align-items:center;gap:6px;
+    border:1px solid var(--line);
+    color:var(--gold-soft);
+    border-radius:999px;
+    padding:8px 13px;
+    font-size:13px;
+    font-weight:700;
+    background:rgba(227,178,75,.07);
+    white-space:nowrap;
+  }
+
+  /* الهيرو */
+  .hero{
+    position:relative;
+    padding:22px 0 30px;
+    overflow:hidden;
+  }
+  .hero::before{
+    content:"";
+    position:absolute;inset:-30% -40% auto -40%;height:420px;
+    background:radial-gradient(60% 60% at 50% 40%,rgba(240,118,30,.20),rgba(240,118,30,0) 70%);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative}
+  .hero h1{
+    font-size:clamp(30px,9.2vw,40px);
+    line-height:1.22;
+    margin:0 0 12px;
+    font-weight:900;
+    letter-spacing:-.02em;
+  }
+  .hero h1 span{color:var(--gold)}
+  .hero p.lead{margin-bottom:18px}
+  .facts{
+    display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none;
+  }
+  .facts li{
+    font-size:12.5px;font-weight:700;
+    border:1px solid var(--line);
+    background:rgba(255,255,255,.03);
+    border-radius:999px;padding:6px 12px;color:var(--gold-soft);
+    display:inline-flex;align-items:center;gap:6px;
+  }
+  .facts li .dot{width:6px;height:6px;border-radius:50%;background:var(--ember);display:inline-block}
+  .stars{color:var(--gold);letter-spacing:1px;font-size:13px}
+  .cta-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    min-height:50px;border-radius:14px;
+    font-weight:800;font-size:15px;
+    border:1px solid transparent;
+    transition:transform .15s ease,filter .15s ease;
+  }
+  .btn:active{transform:scale(.985)}
+  .btn-primary{background:linear-gradient(180deg,var(--ember),#d85f0d);color:#1a0a04;box-shadow:0 10px 24px rgba(240,118,30,.28)}
+  .btn-ghost{background:rgba(255,255,255,.05);border-color:var(--line);color:var(--cream)}
+  .btn-wide{grid-column:1 / -1}
+  .btn svg{width:18px;height:18px;flex:0 0 auto}
+
+  /* الأقسام */
+  section{padding:34px 0}
+  section + section{border-top:1px solid rgba(227,178,75,.12)}
+  .sec-head{margin-bottom:18px}
+
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .tile{
+    background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015));
+    border:1px solid rgba(227,178,75,.16);
+    border-radius:var(--radius);
+    padding:15px 14px;
+  }
+  .tile h3{margin:0 0 6px;font-size:14.5px;font-weight:800;color:var(--gold-soft)}
+  .tile p{margin:0;font-size:13px;line-height:1.7;color:var(--muted)}
+  .tile .ico{
+    width:30px;height:30px;border-radius:9px;
+    display:grid;place-items:center;margin-bottom:9px;
+    background:rgba(240,118,30,.14);color:var(--ember);
+  }
+  .tile .ico svg{width:17px;height:17px}
+
+  /* العروض */
+  .offer{
+    position:relative;
+    background:
+      radial-gradient(120% 100% at 100% 0%,rgba(139,29,34,.35),rgba(139,29,34,0) 60%),
+      linear-gradient(180deg,#26140f,#1b0f0c);
+    border:1px solid rgba(227,178,75,.20);
+    border-radius:var(--radius);
+    padding:16px 16px 14px;
+    margin-bottom:10px;
+    overflow:hidden;
+  }
+  .offer::after{
+    content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:4px;
+    background:linear-gradient(180deg,var(--gold),var(--ember));
+  }
+  .offer h3{margin:0 0 6px;font-size:16.5px;font-weight:900;color:var(--cream)}
+  .offer p{margin:0 0 10px;font-size:13.5px;color:var(--muted);line-height:1.75}
+  .offer .meta{
+    font-size:11.5px;color:var(--gold);
+    display:inline-flex;align-items:center;gap:6px;font-weight:700;
+  }
+  .note{
+    font-size:12.5px;color:var(--muted);
+    border:1px dashed rgba(227,178,75,.28);
+    border-radius:12px;
+    padding:10px 12px;
+    margin-top:12px;
+    background:rgba(227,178,75,.04);
+  }
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+  .chips li{
+    font-size:13px;font-weight:700;
+    border:1px solid rgba(227,178,75,.22);
+    background:rgba(255,255,255,.035);
+    border-radius:10px;padding:7px 12px;color:var(--gold-soft);
+  }
+
+  /* الصور */
+  .shots{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .shot{
+    position:relative;border-radius:14px;overflow:hidden;
+    border:1px dashed rgba(227,178,75,.30);
+    background:linear-gradient(160deg,#2a1611,#170d0a);
+    min-height:134px;
+    display:grid;place-items:center;text-align:center;padding:14px;
+  }
+  .shot.wide{grid-column:1 / -1;min-height:140px}
+  .shot span{font-size:12px;color:var(--muted);line-height:1.6}
+  .shot svg{width:34px;height:34px;color:rgba(227,178,75,.5);margin:0 auto 8px}
+
+  /* المكان */
+  .place{
+    border:1px solid rgba(227,178,75,.18);
+    border-radius:var(--radius);
+    overflow:hidden;
+    background:linear-gradient(180deg,#22130f,#1a0e0b);
+  }
+  .place-map{
+    height:132px;
+    background:
+      repeating-linear-gradient(0deg,rgba(227,178,75,.10) 0 1px,transparent 1px 26px),
+      repeating-linear-gradient(90deg,rgba(227,178,75,.10) 0 1px,transparent 1px 26px),
+      radial-gradient(circle at 52% 48%,rgba(240,118,30,.30),rgba(240,118,30,0) 46%),
+      #1a0f0c;
+    position:relative;
+    display:grid;place-items:center;
+  }
+  .pin{
+    width:44px;height:44px;border-radius:50% 50% 50% 0;
+    transform:rotate(-45deg);
+    background:linear-gradient(180deg,var(--ember),#c9540a);
+    box-shadow:0 10px 22px rgba(0,0,0,.5);
+    position:relative;
+  }
+  .pin::after{
+    content:"";position:absolute;inset:13px;border-radius:50%;background:#2a1409;
+  }
+  .place-body{padding:16px}
+  .row{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid rgba(227,178,75,.10);font-size:14px}
+  .row:last-child{border-bottom:0}
+  .row .k{color:var(--gold);font-weight:800;min-width:62px;font-size:13px}
+  .row .v{color:var(--cream);flex:1}
+  .row .v small{display:block;color:var(--muted);font-size:11.5px;font-weight:400}
+
+  /* أرقام التواصل */
+  .num{
+    display:flex;align-items:center;gap:12px;
+    border:1px solid rgba(227,178,75,.18);
+    border-radius:14px;
+    padding:12px 14px;
+    margin-bottom:9px;
+    background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.012));
+  }
+  .num .ico{
+    width:36px;height:36px;border-radius:11px;display:grid;place-items:center;
+    background:rgba(240,118,30,.14);color:var(--ember);flex:0 0 auto;
+  }
+  .num .ico svg{width:17px;height:17px}
+  .num .digits{font-weight:800;font-size:16px;letter-spacing:.02em;direction:ltr;unicode-bidi:embed}
+  .num .lbl{font-size:11.5px;color:var(--muted);display:block;margin-top:-2px}
+  .num .go{margin-inline-start:auto;color:var(--gold);font-size:12px;font-weight:800}
+
+  /* الفوتر */
+  footer{
+    padding:26px 0 34px;
+    border-top:1px solid rgba(227,178,75,.14);
+    background:#100806;
+  }
+  .foot-mark{
+    display:flex;align-items:center;gap:10px;margin-bottom:14px;
+  }
+  .foot-mark img{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);opacity:.95}
+  .foot-mark strong{font-size:14px;display:block;line-height:1.4}
+  .foot-mark small{color:var(--muted);font-size:11.5px}
+  .disclaimer{
+    font-size:12px;line-height:1.8;color:var(--muted);
+    border:1px solid rgba(227,178,75,.18);
+    background:rgba(139,29,34,.16);
+    border-radius:12px;padding:12px 13px;margin-bottom:14px;
+  }
+  .disclaimer b{color:var(--gold-soft)}
+  .sources{font-size:11.5px;line-height:1.9;color:#9d8b7b}
+  .sources b{color:var(--muted)}
+  .credit{margin-top:14px;font-size:11.5px;color:#8d7c6d}
+
+  /* الشريط الثابت */
+  .actionbar{
+    position:fixed;inset-inline:0;bottom:0;z-index:40;
+    background:rgba(16,8,6,.92);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+    border-top:1px solid rgba(227,178,75,.22);
+    padding:9px 12px calc(9px + env(safe-area-inset-bottom,0px));
+    display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;
+    max-width:520px;margin:0 auto;
+  }
+  .abtn{
+    min-height:50px;border-radius:13px;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+    font-size:12px;font-weight:800;
+    border:1px solid transparent;
+  }
+  .abtn svg{width:19px;height:19px}
+  .abtn.call{background:linear-gradient(180deg,var(--ember),#d85f0d);color:#1a0a04}
+  .abtn.wa{background:#1f9d55;color:#062b14}
+  .abtn.dir{background:rgba(255,255,255,.07);border-color:var(--line);color:var(--cream)}
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+  }
+  @media (min-width:520px){
+    .grid2{grid-template-columns:repeat(2,1fr)}
+  }
+</style>
+</head>
+<body>
+
+<div class="ribbon">نسخة تجريبية غير رسمية · غير معتمدة من المطعم</div>
+
+<div class="wrap">
+  <header class="site">
+    <img class="logo" src="data:image/jpeg;base64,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" alt="شعار مطعم الشريف للمشويات" width="56" height="56">
+    <div>
+      <p class="brand-name">مطعم الشريف للمشويات</p>
+      <p class="brand-sub">بني سويف · شارع عبد السلام عارف</p>
+    </div>
+    <a class="header-call" href="tel:+201281818557" aria-label="اتصل بالمطعم">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+      اتصل
+    </a>
+  </header>
+</div>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <span class="eyebrow">مشويات مصرية · بني سويف</span>
+    <h1>مطعم <span>الشريف</span><br>للمشويات</h1>
+    <p class="lead">
+      كباب وكفتة وطرب وكبدة وفراخ شيش، ومعاهم رز وسلطات وعيش.
+      المطعم في شارع عبد السلام عارف، أمام السجل المدني ومستشفى الكلى.
+    </p>
+    <ul class="facts">
+      <li><span class="stars">★★★★☆</span> 3.9 من 5 · 328 مراجعة على جوجل</li>
+      <li><span class="dot"></span> من 1 لـ 200 جنيه للفرد</li>
+      <li><span class="dot"></span> يقفل 12 منتصف الليل</li>
+    </ul>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="tel:+201281818557">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+        اتصل بالمطعم
+      </a>
+      <a class="btn btn-ghost" href="https://wa.me/201281818557" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.2 14.8l-.4-.2-2.6.7.7-2.5-.2-.4A8 8 0 0 1 12 4Zm-3.3 4c-.2 0-.5.1-.7.4-.3.3-.8.9-.8 1.8s.7 1.9.8 2c.1.2 1.4 2.3 3.5 3.1 1.7.7 2.1.6 2.5.5.4 0 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1l-.7-.4c-.3-.1-1.2-.6-1.4-.7-.2-.1-.3-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.1.2-.3.2-.4v-.4l-.6-1.4c-.1-.3-.2-.3-.4-.3h-.5Z"/></svg>
+        واتساب
+      </a>
+      <a class="btn btn-ghost btn-wide" href="https://www.google.com/maps/search/?api=1&amp;query=29.071976,31.1093458" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        الطريق على جوجل ماب
+      </a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">ليه الشريف</span>
+      <h2>حاجات المطعم نفسه <span class="u">بيقولها</span></h2>
+    </div>
+    <div class="grid2">
+      <div class="tile">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7v6c0 5 3.8 8.4 9 9 5.2-.6 9-4 9-9V7l-9-5Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>مفيش فروع تانية</h3>
+        <p>المطعم بيأكد في كل منشور إن الشريف مالوش فروع تانية، فالطلب دايمًا من الفرع الوحيد.</p>
+      </div>
+      <div class="tile">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M17 6.5c0-1.9-2.2-3-5-3s-5 1.1-5 3 2.2 3 5 3 5 1.1 5 3-2.2 3-5 3-5-1.1-5-3"/></svg></div>
+        <h3>سعر ثابت</h3>
+        <p>منشوراتهم بتقول: «الشريف سعره ثابت مش بيزيد».</p>
+      </div>
+      <div class="tile">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18l-2 8H5l-2-8Z"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+        <h3>سفري وتوصيل</h3>
+        <p>على جوجل: جلوس داخل المكان، طعام سفري، وخدمة توصيل.</p>
+      </div>
+      <div class="tile">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2.5 3 4 5.2 4 7.5A4 4 0 0 1 8 10.5C8 8.2 9.5 6 12 3Z"/><path d="M5 21c1.5-2 4-3 7-3s5.5 1 7 3"/></svg></div>
+        <h3>كبدة بلدي</h3>
+        <p>الكبدة البلدية واحدة من الأطباق اللي المطعم بينزلها في عروضه باستمرار.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">من صفحتهم</span>
+      <h2>العروض اللي <span class="u">أعلنوها</span></h2>
+      <p class="lead">دي العروض اللي المطعم نزلها بنفسه على صفحته، بمكوناتها زي ما كتبوها.</p>
+    </div>
+
+    <article class="offer">
+      <h3>ميكس الفرسان</h3>
+      <p>٣ قطع فراخ شيش + صباع طرب + قطعتين كباب + صباعين كفتة + قطعتين كبدة + قطعة نيفا + رز وسلطات وعيش.</p>
+      <span class="meta">من عروضهم المعلنة</span>
+    </article>
+
+    <article class="offer">
+      <h3>عرض البطل</h3>
+      <p>نص فرخة + ٣ صوابع كفتة + ٢ صباع طرب + حبل ممبار + رز وسلطات وعيش.</p>
+      <span class="meta">من عروضهم المعلنة</span>
+    </article>
+
+    <article class="offer">
+      <h3>عرض السوايفة</h3>
+      <p>ربع فرخة + ٣ صوابع كفتة + رز وسلطات وعيش.</p>
+      <span class="meta">من عروضهم المعلنة</span>
+    </article>
+
+    <article class="offer">
+      <h3>الصينية الكبيرة</h3>
+      <p>فرخة كاملة + ربع كباب + ربع طرب + ربع كفتة + ربع كبدة + ربع ممبار + رز وسلطات وعيش.</p>
+      <span class="meta">من عروضهم المعلنة</span>
+    </article>
+
+    <p class="note">الأسعار مش منشورة على صفحة المطعم. اسأل على سعر العرض المتاح النهاردة على <a href="tel:+201281818557" style="color:var(--gold-soft);font-weight:800;direction:ltr;display:inline-block">01281818557</a></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">المشويات</span>
+      <h2>اللي بيتشوى <span class="u">عند الشريف</span></h2>
+      <p class="lead">الأطباق دي كلها مذكورة في عروض المطعم نفسه.</p>
+    </div>
+    <ul class="chips">
+      <li>كباب</li>
+      <li>كفتة</li>
+      <li>طرب</li>
+      <li>كبدة بلدي</li>
+      <li>فراخ شيش</li>
+      <li>نيفا</li>
+      <li>ممبار</li>
+      <li>رز</li>
+      <li>سلطات</li>
+      <li>عيش</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">المنيو</span>
+      <h2>المنيو والأسعار <span class="u">مكانهم هنا</span></h2>
+    </div>
+    <div class="tile">
+      <h3>القسم ده بيتحط فيه منيو المطعم</h3>
+      <p>
+        الأطباق والأسعار بيحطها المطعم بنفسه، عشان تبقى مظبوطة وبتتحدث.
+        إحنا مش بنكتب أسعار ولا أطباق من عندنا. لو عايز تعرف السعر النهاردة، كلّم المطعم.
+      </p>
+    </div>
+    <div class="cta-row" style="margin-top:12px">
+      <a class="btn btn-primary btn-wide" href="tel:+201281818557">اسأل على الأسعار بالتليفون</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">الصور</span>
+      <h2>أماكن <span class="u">صور المطعم</span></h2>
+      <p class="lead">الأماكن دي محجوزة لصور المطعم الحقيقية. مش بنستخدم صور من حد تاني.</p>
+    </div>
+    <div class="shots">
+      <div class="shot wide">
+        <div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="m21 16-5-5-6 6"/></svg>
+          <span>صورة الصينية الكبيرة</span>
+        </div>
+      </div>
+      <div class="shot">
+        <div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="m21 16-5-5-6 6"/></svg>
+          <span>صورة المشاوي</span>
+        </div>
+      </div>
+      <div class="shot">
+        <div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="m21 16-5-5-6 6"/></svg>
+          <span>صورة المكان من جوه</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">المكان والمواعيد</span>
+      <h2>تلاقينا <span class="u">فين</span></h2>
+    </div>
+    <div class="place">
+      <div class="place-map" role="img" aria-label="موقع المطعم على الخريطة">
+        <div class="pin"></div>
+      </div>
+      <div class="place-body">
+        <div class="row">
+          <span class="k">العنوان</span>
+          <span class="v">شارع عبد السلام عارف، أمام السجل المدني ومستشفى الكلى<small>قسم بني سويف · كود المكان على جوجل: 34C5+QPX</small></span>
+        </div>
+        <div class="row">
+          <span class="k">المواعيد</span>
+          <span class="v">يقفل 12 منتصف الليل<small>حسب قائمة المطعم على جوجل · أكّد الميعاد بالتليفون</small></span>
+        </div>
+        <div class="row">
+          <span class="k">الخدمة</span>
+          <span class="v">جلوس داخل المكان، وطعام سفري، وخدمة توصيل<small>حسب قائمة المطعم على جوجل</small></span>
+        </div>
+      </div>
+    </div>
+    <div class="cta-row" style="margin-top:12px">
+      <a class="btn btn-ghost btn-wide" href="https://www.google.com/maps/search/?api=1&amp;query=29.071976,31.1093458" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        افتح الاتجاهات
+      </a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">كلّمهم</span>
+      <h2>أرقام المطعم <span class="u">بنفسه</span></h2>
+      <p class="lead">الأرقام دي المطعم بينشرها في منشوراته، وواحد منها موجود على جوجل.</p>
+    </div>
+    <a class="num" href="tel:+201281818557">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></span>
+      <span>
+        <span class="digits">012 81818557</span>
+        <span class="lbl">الرقم الأساسي · موجود على جوجل</span>
+      </span>
+      <span class="go">اتصل</span>
+    </a>
+    <a class="num" href="tel:+201140313515">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></span>
+      <span>
+        <span class="digits">011 40313515</span>
+        <span class="lbl">رقم تاني من منشوراتهم</span>
+      </span>
+      <span class="go">اتصل</span>
+    </a>
+    <a class="num" href="tel:+201034301143">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></span>
+      <span>
+        <span class="digits">010 34301143</span>
+        <span class="lbl">رقم تاني من منشوراتهم</span>
+      </span>
+      <span class="go">اتصل</span>
+    </a>
+    <div class="cta-row" style="margin-top:12px">
+      <a class="btn btn-ghost btn-wide" href="https://wa.me/201281818557" rel="noopener">كلّمهم على واتساب</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-mark">
+      <img src="data:image/jpeg;base64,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" alt="شعار المطعم" width="38" height="38">
+      <div>
+        <strong>مطعم الشريف للمشويات</strong>
+        <small>بني سويف · شارع عبد السلام عارف</small>
+      </div>
+    </div>
+    <p class="disclaimer">
+      <b>نسخة تجريبية غير رسمية · غير معتمدة من المطعم.</b>
+      الصفحة دي معمولة كنموذج تصميم، ومش الموقع الرسمي للمطعم، ومش تابعة له.
+      مفيش أي حجز أو طلب بيتم من هنا.
+    </p>
+    <p class="sources">
+      <b>المصادر:</b>
+      قائمة المطعم على جوجل (الاسم، التقييم، فئة الطعام، مدى السعر، الرقم، موعد الغلق، خدمات المكان).
+      منشورات صفحة المطعم على فيسبوك (الأرقام التلاتة، العنوان، جملة «ليس لديه فروع أخرى»، أسماء العروض ومكوناتها، جملة «سعره ثابت مش بيزيد»).
+      الصور: أماكن محجوزة لحد ما المطعم يبعت صوره.
+    </p>
+    <p class="credit">تصميم الصفحة: محمود أحمد، بني سويف.</p>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="تواصل سريع">
+  <a class="abtn call" href="tel:+201281818557">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+    اتصل
+  </a>
+  <a class="abtn wa" href="https://wa.me/201281818557" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.2 14.8l-.4-.2-2.6.7.7-2.5-.2-.4A8 8 0 0 1 12 4Zm-3.3 4c-.2 0-.5.1-.7.4-.3.3-.8.9-.8 1.8s.7 1.9.8 2c.1.2 1.4 2.3 3.5 3.1 1.7.7 2.1.6 2.5.5.4 0 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1l-.7-.4c-.3-.1-1.2-.6-1.4-.7-.2-.1-.3-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.1.2-.3.2-.4v-.4l-.6-1.4c-.1-.3-.2-.3-.4-.3h-.5Z"/></svg>
+    واتساب
+  </a>
+  <a class="abtn dir" href="https://www.google.com/maps/search/?api=1&amp;query=29.071976,31.1093458" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+    الطريق
+  </a>
+</nav>
+
+</body>
+</html>
